@@ -1,3 +1,4 @@
+Link to google doc with meeting notes: https://docs.google.com/document/d/1sLmxRoAHgrvSq0rMEdaMKND5j1HOCAhDX2fh7OY5Onc/edit?usp=sharing
 Attendance: All present and accounted for 
 - Everyone is working on the Figma page and talking over discord 
 
