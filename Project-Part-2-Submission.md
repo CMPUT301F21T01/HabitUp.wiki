@@ -10,4 +10,4 @@ Figma link: https://www.figma.com/file/JchThuQL9gb8fX35f2jeNV/HabitUp?node-id=0%
 
 Task 3. Object-Oriented Analysis (Assigned to Matt and Alex)
 
-https://github.com/CMPUT301F21T01/HabitUp/issues/5
+https://github.com/CMPUT301F21T01/HabitUp/wiki/CRC-Cards
